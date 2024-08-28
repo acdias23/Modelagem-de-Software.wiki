@@ -5,7 +5,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | A ordem de venda fica disponível para a visualização na carteira do usuário |
-| Fluxo Principal | 1. O usuário poderá escolher qual ação deseja vender |2. O usuário envia uma ordem de venda por quantidade de ações ou por valor
+| Fluxo Principal | 1. O usuário poderá escolher qual ação deseja vender | 2. O usuário envia uma ordem de venda por quantidade de ações ou por valor
 3. O usuário confirma a OV |
 | Fluxo Alternativo |
 1.1. O usuário seleciona a ação a ser vendida
