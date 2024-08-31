@@ -28,7 +28,7 @@
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | A página com informações da carteira é exibida |
 | Fluxo Principal | 1. O usuário acessa a carteira para visualizar suas ações <br> 2. O usuário escolhe se deseja criar grupo de ações, agrupar ações ou visualizá-las separadamente, podendo filtrar por maiores altas ou baixas |
-| Fluxo Alternativo | 1.1. O usuário seleciona a opção de compra de ações <br> 1.2. O usuário é redirecionado para pagina de compras (UC-03) <br> <br>  2.1. O usuário seleciona a opção de vende de ações <br> 2.2. O usuário é redirecionado a página de vendas (UC-07) <br> <br> 3.1. O usuário clica em gerar extrato <br> 3.2. O usuário seleciona o período desejado <br> 3.3. O sistema gera um extrato deste período <br> <br> 4.1. O usuário clica na opção de compra rápida em uma de suas ações <br> 4.2. O sistema realiza uma OC <br> <br> 5.1. O usuário clica na opção de venda rápida em uma de suas ações <br> 5.2. O sistema realiza uma OV <br> |
+| Fluxo Alternativo | 1.1. O usuário seleciona a opção de compra de ações <br> 1.2. O usuário é redirecionado para pagina de compras (UC-08) <br> <br>  2.1. O usuário seleciona a opção de vende de ações <br> 2.2. O usuário é redirecionado a página de vendas (UC-07) <br> <br> 3.1. O usuário clica em gerar extrato <br> 3.2. O usuário seleciona o período desejado <br> 3.3. O sistema gera um extrato deste período <br> <br> 4.1. O usuário clica na opção de compra rápida em uma de suas ações <br> 4.2. O sistema realiza uma OC <br> <br> 5.1. O usuário clica na opção de venda rápida em uma de suas ações <br> 5.2. O sistema realiza uma OV <br> |
 | Fluxo de Exceção | 1. O usuário não possui nada em sua carteira <br> 2. O sistema gera uma opção para direcionar a página de compras |
 
 
