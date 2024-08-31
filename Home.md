@@ -20,8 +20,8 @@
 | Fluxo Alternativo | 1.1. O usuário seleciona a ação a ser comprada<br> 1.2. O usuário coloca OC a mercado <br> 1.3. O usuário confirma a OC <br> <br> 2.1. O usuário seleciona a ação a ser comprada<br> 2.2. O usuário configura um gatilho para o valor desejado <br> 2.3. O usuário confirma o gatilho de OC <br><br> 3.1 O usuário seleciona a ação a ser comprada<br> 3.2 O usuário coloca a opção de compra automaticamente por lote ou frações <br> 3.3 O sistema emite um aviso informando que a negociação está sendo feita através do mercado fracionário |
 | Fluxo de Exceção | 1. O usuário não confirma a OC <br> 2. O sistema cancela a OC automaticamente |
 
-# UC-09 Acessar carteira
-| Identificação | UC-08 Acessar carteira |
+# UC-09 Acessar Carteira
+| Identificação | UC-08 Acessar Carteira |
 |-------------------|-------------------------|
 | Função | Acessar carteira de investimentos |
 | Atores | Usuário |
