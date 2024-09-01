@@ -2,7 +2,7 @@
 ![Captura de tela 2024-09-01 172042](https://github.com/user-attachments/assets/4d464520-05c1-420d-a23d-84d91b2f4588)
 
 # Especificação dos Casos de Uso
-# UC-01 Gerenciar Cadastro
+## UC-01 Gerenciar Cadastro
 | Identificação     | UC-01 Gerenciar Cadastro | 
 |-------------------|-------------------------|
 | Função            | Realizar ou Alterar o cadastro  | 
@@ -13,7 +13,7 @@
 | Fluxo Alternativo | 1. O usuário informa os dados a partir da conta Google <br> 2. Retorna ao passo 3 do Fluxo Principal <br><br> 1. O usuário já possui um cadastro no sistema e deseja alterá-lo. <br> 2. O sistema exibe os dados do usuário, possibilitando-o de fazer qualquer modificação. <br> 3. O sistema realiza uma nova verificação.|
 | Fluxo de Exceção  | 1. O usuário não finaliza o preenchimento das caixas de texto de acordo com o requisitado <br> 2. O Sistema informa que os dados não foram completamente preenchidos<br>3. Retorna ao passo 2 do Fluxo Principal <br><br>1. O Cliente preenche dados incorretos ou senha muito fraca<br>2. O Sistema informa que os dados do cliente não condizem com o requerido<br>3. O Cliente corrige os dados<br>4. Retorna ao passo 4 do Fluxo Principal <br><br> 1. Os dados ou documentação do usuário não são aprovados na verificação. <br> 2.Indica a divergência do dado ou documentação. <br> 3. Retorna ao passo 2 do Fluxo Principal.
 
-# UC-02 Logar
+## UC-02 Logar
 | Identificação     | UC-02 Logar | 
 |-------------------|-------------------------|
 | Função            | Realizar login  | 
@@ -24,7 +24,7 @@
 | Fluxo Alternativo | 1. O usuário não possuem login na plataforma<br> 2. O usuário é redirecionado a página de cadastro (Extensão para o caso de uso UC-01 Gerenciar Cadastro)<br>3. Retornar ao passo 3 do Fluxo Principal<br><br>1. O usuário acessa a conta com a própria conta Google<br>2. Retornar ao passo 4 do Fluxo Principal|
 | Fluxo de Exceção  | 1. O Sistema informa que as credenciais estão erradas<br>2. Caso seja a primeira, segunda ou terceira tentativa, o usuário tem a possibilidade de  corrigir os dados. <br>3. Retornar ao passo 3 do Fluxo Principal.  <br> <br> 1. O Sistema informa que as credenciais estão erradas pela quarta vez. <br> 2. O login é bloqueado temporariamente e o bloqueio será comunicado por SMS ou e-mail.  <br> <br> 1. O Sistema informa que há divergência no Código de Verificação. 2. Retorna ao passo 4 do Fluxo Principal. |
 
-# UC-03 Esquecer a Senha
+## UC-03 Esquecer a Senha
 | Identificação     | UC-02 Esquecer a Senha | 
 |-------------------|-------------------------|
 | Função            | Alterar a Senha  | 
@@ -34,7 +34,7 @@
 | Fluxo Principal   | 1. O usuário esqueceu a senha e deseja alterá-la <br> 2. O usuário insere o e-mail para a verificação. <br> 3. Um e-mail é enviado com o código de verificação. <br> 4. Após verificado o e-mail, o sistema possibilita o usuário de alterar a senha.<br> 5. Após alterada, o usuário é redirecionado a página de login (Extensão para o caso de uso UC-02 Logar) |
 | Fluxo de Exceção  | - |
 
-# UC-04 Cancelar
+## UC-04 Cancelar
 | Identificação     | UC-04 Cancelar | 
 |-------------------|-------------------------|
 | Função            | Cancelar Ordens de Compra e Venda  | 
@@ -45,7 +45,7 @@
 | Fluxo Alternativo | 1. O usuário possui dificuldade na hora de cancelar a sua ordem de compra ou venda <br> 2. O usuário acessa a aba de Solicitar Ajuda. <br>3. O usuário entra em contato com o atendimento ao cliente da B3. <br> 4. O funcionário solicita o  cancelamento da ordem de compra ou venda do usuário. <br> 5. Retornar ao passo 4 do Fluxo Principal |
 | Fluxo de Exceção  | 1. O Sistema envia uma notificação informando que a ordem de compra ou venda já foi executada, portanto, não é possível cancelá-la.  |
 
-# UC-05 Consultar
+## UC-05 Consultar
 | Identificação     | UC-05 Consultar | 
 |-------------------|-------------------------|
 | Função            | Consultar o status e históricos das OC e OV | 
@@ -57,7 +57,7 @@
 | Fluxo de Exceção  | - |
 
 
-# UC-07 Vender
+## UC-07 Vender
 | Identificação | UC-07 Vender |
 |-------------------|-------------------------|
 | Função | Realizar venda de ações |
@@ -68,7 +68,7 @@
 | Fluxo Alternativo | 1.1. O usuário seleciona a ação a ser vendida <br> 1.2. O usuário coloca OV a mercado <br> 1.3. O usuário confirma a OV <br> <br> 2.1. O usuário seleciona a ação a ser vendida <br> 2.2. O usuário configura um gatilho para o valor desejado <br> 2.3. O usuário confirma o gatilho de OV <br><br> 3.1 O usuário seleciona a ação a ser vendida <br> 3.2 O usuário coloca a opção de venda automaticamente por lote ou frações <br> 3.3 O sistema emite um aviso informando que a negociação está sendo feita através do mercado fracionário |
 | Fluxo de Exceção | 1. O usuário não confirma a OV <br> 2. O sistema cancela a OV automaticamente |
 
-# UC-08 Comprar
+## UC-08 Comprar
 | Identificação | UC-08 Comprar |
 |-------------------|-------------------------|
 | Função | Comprar ações |
@@ -79,7 +79,7 @@
 | Fluxo Alternativo | 1.1. O usuário seleciona a ação a ser comprada<br> 1.2. O usuário coloca OC a mercado <br> 1.3. O usuário confirma a OC <br> <br> 2.1. O usuário seleciona a ação a ser comprada<br> 2.2. O usuário configura um gatilho para o valor desejado <br> 2.3. O usuário confirma o gatilho de OC <br><br> 3.1 O usuário seleciona a ação a ser comprada<br> 3.2 O usuário coloca a opção de compra automaticamente por lote ou frações <br> 3.3 O sistema emite um aviso informando que a negociação está sendo feita através do mercado fracionário |
 | Fluxo de Exceção | 1. O usuário não confirma a OC <br> 2. O sistema cancela a OC automaticamente |
 
-# UC-09 Acessar Carteira
+## UC-09 Acessar Carteira
 | Identificação | UC-08 Acessar Carteira |
 |-------------------|-------------------------|
 | Função | Acessar carteira de investimentos |
@@ -90,7 +90,7 @@
 | Fluxo Alternativo | 1.1. O usuário seleciona a opção de compra de ações <br> 1.2. O usuário é redirecionado para pagina de compras (UC-08) <br> <br>  2.1. O usuário seleciona a opção de vende de ações <br> 2.2. O usuário é redirecionado a página de vendas (UC-07) <br> <br> 3.1. O usuário clica em gerar extrato <br> 3.2. O usuário seleciona o período desejado <br> 3.3. O sistema gera um extrato deste período <br> <br> 4.1. O usuário clica na opção de compra rápida em uma de suas ações <br> 4.2. O sistema realiza uma OC <br> <br> 5.1. O usuário clica na opção de venda rápida em uma de suas ações <br> 5.2. O sistema realiza uma OV <br> |
 | Fluxo de Exceção | 1. O usuário não possui nada em sua carteira <br> 2. O sistema gera uma opção para direcionar a página de compras |
 
-# UC-10 Cotar Ações 
+## UC-10 Cotar Ações 
 | Identificação | UC-10 Cotar Ações |
  |----------------|-------------------| 
  | Função | Visualizar cotações de ações e realizar simulações de negócios |
