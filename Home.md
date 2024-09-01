@@ -1,5 +1,5 @@
 ## Integrantes
-<br> Ana Clara Dias Cruz
-Carolina Stancov
-Gabrielly Hungaro
-Sofia Fernandes
+* Ana Clara Dias Cruz
+* Carolina Stancov
+* Gabrielly Hungaro
+* Sofia Fernandes
