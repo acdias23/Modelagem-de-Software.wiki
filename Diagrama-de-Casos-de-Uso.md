@@ -58,7 +58,7 @@
 | Fluxo de Exceção  | - |
 
 ## UC-06 Modificar
-| Identificação | UC-01 Modificar |
+| Identificação | UC-06 Modificar |
 |-------------------|-------------------------|
 | Função | Modificar Ordens de Compra e Venda |
 | Atores | Usuários |
