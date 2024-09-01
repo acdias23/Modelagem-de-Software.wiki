@@ -80,7 +80,7 @@
 | Fluxo de Exceção | 1. O usuário não confirma a OV <br> 2. O sistema cancela a OV automaticamente |
 
 ## UC-08 Comprar
-| Identificação | UC-09 Comprar |
+| Identificação | UC-08 Comprar |
 |-------------------|-------------------------|
 | Função | Comprar ações |
 | Atores | Usuário |
