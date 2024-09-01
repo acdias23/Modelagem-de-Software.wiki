@@ -1,5 +1,5 @@
 
-![Captura de tela 2024-09-01 183355](https://github.com/user-attachments/assets/260e180c-1427-44b7-9ac3-230f148c1573)
+![Captura de tela 2024-09-01 183540](https://github.com/user-attachments/assets/00510ce8-1dec-4d4d-8b84-a1fe31846d0f)
 
 
 # Especificação dos Casos de Uso
