@@ -102,3 +102,14 @@
 | Fluxo Alternativo | 1.1. O usuário clica no botão "Maiores Altas" ou "Maiores Baixas". <br> 1.2. O sistema exibe a lista de ações com as maiores altas ou baixas do dia. <br> 1.3. O usuário clica no botão "Simular Negócio" para uma ação na lista. <br> 1.4. Retorna ao passo 7 do Fluxo Principal. <br> 2.1. O usuário ativa a opção de "Sugestões de Compra e Venda". <br> 2.2. O sistema analisa o perfil do usuário e suas ações na carteira. <br> 2.3. O sistema exibe sugestões personalizadas de compra e venda de ações. <br> 3.1. O usuário ativa a opção de "Alertas de Cotação".<br> 3.2. O sistema solicita as preferências de alerta (cotação alvo, variação percentual, e-mail ou SMS).<br> 3.3. O usuário preenche as preferências.<br> 3.4. O sistema armazena as preferências e envia alertas conforme configurado. | 
 | Fluxo de Exceção | 1. O usuário preenche dados inválidos na simulação de negócio. <br> 2. O sistema exibe uma mensagem de erro informando os dados incorretos. <br>3. O usuário corrige os dados.<br> 4. Retorna ao passo 9 do Fluxo Principal.
 
+## UC-11 Solicitar Ajuda
+
+| Identificação | UC-11 Solicitar Ajuda |
+|----------------|-------------------| 
+| Função | Fornecer suporte e orientação ao usuário | 
+| Atores | Usuário, Funcionário | 
+| Pré-condição | O usuário deve estar autenticado no sistema |
+| Pós-condição | O usuário recebe as informações necessárias ou suporte solicitado | 
+| Fluxo Principal | 1. O usuário acessa a seção de ajuda ou suporte no sistema <br> 2. O Sistema apresenta opções de ajuda, incluindo a "Guia do Iniciante" <br> 3. O usuário seleciona a "Guia do Iniciante" para obter orientações básicas <br> 4. O Sistema exibe a "Guia do Iniciante" com informações e tutoriais sobre como utilizar o sistema e como realizar operações básicas <br> 5. O usuário pode seguir as instruções da guia para entender o funcionamento do sistema e como realizar operações básicas |
+| Fluxo Alternativo | 1. O usuário pode optar por contatar o suporte técnico diretamente através de um formulário ou chat <br> 2. O Sistema encaminha a solicitação para a equipe de suporte <br> 3. A equipe de suporte fornece assistência personalizada ao usuário, conforme solicitado | | Fluxo de Exceção | 1. O usuário não encontra a "Guia do Iniciante" ou tem dificuldades para acessá-la <br> 2. O Sistema exibe uma mensagem de erro ou redireciona o usuário para a equipe de suporte <br> 3. A equipe de suporte entra em contato com o usuário para resolver o problema <br><br> 1. O conteúdo da "Guia do Iniciante" está desatualizado ou incorreto <br> 2. O Sistema exibe uma mensagem informando que o conteúdo está sendo atualizado <br> 3. O usuário é orientado a contatar a equipe de suporte para obter informações corretas ou assistência imediata |
+
