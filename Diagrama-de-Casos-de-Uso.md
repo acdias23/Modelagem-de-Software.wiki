@@ -1,5 +1,6 @@
 
-![Captura de tela 2024-09-01 172042](https://github.com/user-attachments/assets/4d464520-05c1-420d-a23d-84d91b2f4588)
+![Captura de tela 2024-09-01 183355](https://github.com/user-attachments/assets/260e180c-1427-44b7-9ac3-230f148c1573)
+
 
 # Especificação dos Casos de Uso
 ## UC-01 Gerenciar Cadastro
