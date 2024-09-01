@@ -26,7 +26,7 @@
 | Fluxo de Exceção  | 1. O Sistema informa que as credenciais estão erradas<br>2. Caso seja a primeira, segunda ou terceira tentativa, o usuário tem a possibilidade de  corrigir os dados. <br>3. Retornar ao passo 3 do Fluxo Principal.  <br> <br> 1. O Sistema informa que as credenciais estão erradas pela quarta vez. <br> 2. O login é bloqueado temporariamente e o bloqueio será comunicado por SMS ou e-mail.  <br> <br> 1. O Sistema informa que há divergência no Código de Verificação. 2. Retorna ao passo 4 do Fluxo Principal. |
 
 ## UC-03 Esquecer a Senha
-| Identificação     | UC-02 Esquecer a Senha | 
+| Identificação     | UC-03 Esquecer a Senha | 
 |-------------------|-------------------------|
 | Função            | Alterar a Senha  | 
 | Atores            | Usuário  | 
@@ -70,7 +70,7 @@
 | Fluxo de Exceção | 1. O usuário não confirma a OV <br> 2. O sistema cancela a OV automaticamente |
 
 ## UC-08 Comprar
-| Identificação | UC-08 Comprar |
+| Identificação | UC-09 Comprar |
 |-------------------|-------------------------|
 | Função | Comprar ações |
 | Atores | Usuário |
@@ -81,7 +81,7 @@
 | Fluxo de Exceção | 1. O usuário não confirma a OC <br> 2. O sistema cancela a OC automaticamente |
 
 ## UC-09 Acessar Carteira
-| Identificação | UC-08 Acessar Carteira |
+| Identificação | UC-09 Acessar Carteira |
 |-------------------|-------------------------|
 | Função | Acessar carteira de investimentos |
 | Atores | Usuário |
