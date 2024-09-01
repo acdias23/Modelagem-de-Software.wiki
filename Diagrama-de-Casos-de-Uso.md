@@ -1,4 +1,4 @@
-# Diagrama de Casos de Uso
+
 ![Captura de tela 2024-09-01 172042](https://github.com/user-attachments/assets/4d464520-05c1-420d-a23d-84d91b2f4588)
 
 # Especificação dos Casos de Uso
