@@ -66,7 +66,7 @@
 | Pós-condição | - |
 | Fluxo Principal | 1. O usuário deve acessar a aba de Consulta <br> 2. O usuário deve selecionar qual OC ou OV que deseja modificar<br> 3. O usuário seleciona a opção "Modificar"<br>4. O sistema verifica se a ordem de compra ou venda já foi executada<br>5.Após a liberação da verificação, o usuário consegue fazer as modificações conforme necessita referente aquela OC ou OV<br>6. O usuário salva as modificações solicitadas|
 | Fluxo Alternativo | 1. O usuário possui dificuldade na hora de modificar a sua ordem de compra ou venda <br>2. O usuário acessa a aba de Solicitar Ajuda <br>3. O usuário entra em contato com o atendimento ao cliente da B3 <br>4. O funcionário solicita a modificação da ordem de compra ou venda do usuário<br>5. Retornar ao passo 4 do Fluxo Principal|
-| Fluxo de Exceção | 1. O Sistema envia uma notificação informando que a ordem de compra ou venda já foi executada, portanto, não é possível cancelá-la|
+| Fluxo de Exceção | 1. O Sistema envia uma notificação informando que a ordem de compra ou venda já foi executada, portanto, não é possível modificá-la|
 
 ## UC-07 Vender
 | Identificação | UC-07 Vender |
