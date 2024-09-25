@@ -53,7 +53,7 @@
 | Atores            | Usuário  | 
 | Pré-condição      | O usuário deve estar logado|
 | Pós-condição      | -  |
-| Fluxo Principal   | 1. O usuário acessa a página de login do sistema <br> 2. Solicita o acesso a aba de consultas. <br> 3. Visualiza o status, histórico e ações relacionadas a Ordem de Compra e Venda e o sistema também exibe a data e hora do último login.|
+| Fluxo Principal   | 1. O usuário acessa a página de consulta do sistema <br> 2. Informa o código da ação que deseja consultar. <br> 3. Visualiza o status, histórico e ações relacionadas a Ordem de Compra e Venda e o sistema também exibe a data e hora do último login.|
 | Fluxo Alternativo | - |
 | Fluxo de Exceção  | - |
 
