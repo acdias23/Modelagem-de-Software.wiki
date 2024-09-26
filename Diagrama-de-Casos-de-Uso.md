@@ -1,5 +1,5 @@
 
-![Captura de tela 2024-09-01 183540](https://github.com/user-attachments/assets/00510ce8-1dec-4d4d-8b84-a1fe31846d0f)
+![Diagrama de casos de uso drawio](https://github.com/user-attachments/assets/2425ebfe-0a39-4ffe-85a3-461f429ad8a2)
 
 
 # Especificação dos Casos de Uso
