@@ -86,7 +86,7 @@
 | Atores | Usuário |
 | Pré-condição | Estar logado no sistema |
 | Pós-condição | A ordem de compra fica disponível para a visualização na carteira do usuário |
-| Fluxo Principal | 1. O usuário poderá escolher qual ação deseja comprar <br>2. O sistema apresenta o gráfico intraday e o histórico da ação <br> 3. O usuário envia uma ordem de compra por quantidade de ações ou por valor <br> 4. O usuário confirma a OC <br> 4. O sistema envia a OC para a B3|
+| Fluxo Principal | 1. O usuário poderá escolher qual ação deseja comprar <br>2. O sistema apresenta o gráfico intraday e o histórico da ação <br> 3. O usuário envia uma ordem de compra por quantidade de ações ou por valor <br> 4. O usuário confirma a OC <br> 5. O sistema envia a OC para a B3|
 | Fluxo Alternativo | 1.1. O usuário seleciona a ação a ser comprada<br> 1.2. O usuário coloca OC a mercado <br> 1.3. O usuário confirma a OC <br> 1.4. O sistema envia a OC para a B3<br> <br> 2.1. O usuário seleciona a ação a ser comprada<br> 2.2. O usuário configura um gatilho para o valor desejado <br> 2.3. O usuário confirma o gatilho de OC <br> 2.4. O sistema envia a OC para a B3<br><br> 3.1 O usuário seleciona a ação a ser comprada<br> 3.2 O usuário coloca a opção de compra automaticamente por lote ou frações <br> 3.3 O sistema emite um aviso informando que a negociação está sendo feita através do mercado fracionário <br> 3.4. O sistema envia a OC para a B3|
 | Fluxo de Exceção | 1. O usuário não confirma a OC <br> 2. O sistema cancela a OC automaticamente |
 
